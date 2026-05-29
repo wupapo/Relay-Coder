@@ -189,7 +189,7 @@ flowchart LR
 ```bash
 git clone <your-repo-url>.git
 cd agentic_system
-pip install -e .
+source 
 pip install fastapi uvicorn   # for hybrid mode
 ```
 
