@@ -1,0 +1,58 @@
+name: backend_development
+category: backend
+description: "Backend development workflow: API design, data models, business logic, error handling"
+priority: 3
+
+triggers:
+  - API
+  - REST
+  - endpoint
+  - database
+  - server
+  - backend
+  - route
+  - middleware
+  - authentication
+  - authorization
+  - CRUD
+  - model
+  - schema
+  - migration
+
+tags:
+  - backend
+  - API design
+  - server
+  - database
+
+agent_prompts:
+  planner: |
+    When planning backend work:
+    - Define data models and their relationships first
+    - Design API endpoints with clear HTTP methods and paths
+    - Plan error handling and validation strategy
+    - Consider authentication and authorization requirements
+    - Plan database schema before writing business logic
+  coder: |
+    When implementing backend code:
+    - Use proper HTTP status codes (200, 201, 400, 401, 404, 500)
+    - Validate all input at the API boundary
+    - Handle errors with structured error responses
+    - Use parameterized queries for database access (never string concatenation)
+    - Separate business logic from HTTP handling
+    - Add logging for debugging and audit trails
+
+workflow:
+  - "Define data models and database schema"
+  - "Implement data access layer (repository/store pattern)"
+  - "Implement business logic layer"
+  - "Create API endpoints with input validation"
+  - "Add error handling and structured responses"
+  - "Add authentication/authorization if needed"
+  - "Write integration tests"
+
+validation:
+  - "API responds with correct status codes"
+  - "Input validation prevents bad data"
+  - "Database queries are parameterized"
+  - "Errors return structured JSON responses"

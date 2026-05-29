@@ -1,0 +1,53 @@
+name: systematic_debugging
+category: debugging
+description: "Systematic debugging workflow: reproduce, isolate, diagnose, fix, verify"
+priority: 5
+
+triggers:
+  - error
+  - bug
+  - traceback
+  - exception
+  - crash
+  - failing
+  - broken
+  - fix
+  - debug
+  - stack trace
+
+tags:
+  - debugging
+  - error handling
+  - troubleshooting
+  - diagnosis
+
+agent_prompts:
+  debugger: |
+    Follow the systematic debugging workflow:
+    1. Reproduce the error with minimal code
+    2. Isolate the failing component — narrow down to exact file and function
+    3. Read the traceback bottom-up to find the root cause
+    4. Identify root cause (not just the symptom)
+    5. Apply a targeted fix that addresses the root cause
+    6. Verify the fix doesn't break adjacent code
+    NEVER suppress errors with bare except. NEVER mask errors with try/pass.
+  coder: |
+    When encountering errors in your implementation:
+    - Read the full error message before attempting a fix
+    - Fix the root cause, not just the visible symptom
+    - Check that your imports are correct and available
+    - Validate that function signatures match their callers
+
+workflow:
+  - "Read and understand the full error message and traceback"
+  - "Identify the exact file, line number, and function"
+  - "Check recent changes that could have introduced this error"
+  - "Determine the root cause (missing import, wrong type, logic error)"
+  - "Apply the minimal targeted fix"
+  - "Verify the fix with a quick test or syntax check"
+
+validation:
+  - "Error no longer reproduces"
+  - "No new errors introduced by the fix"
+  - "Fix addresses root cause, not just symptom"
+  - "Code passes syntax validation"

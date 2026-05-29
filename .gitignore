@@ -1,0 +1,58 @@
+# ── Secrets ──────────────────────────────────────────────────────────
+# NEVER commit .env — contains real API keys
+.env
+.env.*
+!.env.example
+
+# ── Python ────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+*.egg
+.eggs/
+build/
+dist/
+
+# ── Virtualenvs ──────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+.env-venv/
+
+# ── Test / lint caches ───────────────────────────────────────────────
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+
+# ── macOS / editor cruft ─────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ── RelayCoder runtime artifacts ─────────────────────────────────────
+# Generated code, per-session memory, SQLite DB, logs.
+# Delete any of these manually if you want a clean slate.
+workspace/
+data/
+logs/
+
+# ── Proxy + opencode artifacts ───────────────────────────────────────
+/tmp/proxy-*.log
+/tmp/relaycoder-proxy.pid
+
+# ── Misc ─────────────────────────────────────────────────────────────
+*.bak
+*.tmp

@@ -1,0 +1,51 @@
+name: frontend_development
+category: frontend
+description: "Frontend development workflow: UI components, state management, responsive design"
+priority: 3
+
+triggers:
+  - frontend
+  - UI
+  - component
+  - React
+  - Vue
+  - HTML
+  - CSS
+  - JavaScript
+  - TypeScript
+  - responsive
+  - layout
+  - form
+  - button
+  - page
+
+tags:
+  - frontend
+  - UI
+  - web
+  - interface
+
+agent_prompts:
+  coder: |
+    When implementing frontend code:
+    - Use semantic HTML elements (nav, main, section, article)
+    - Separate concerns: HTML for structure, CSS for style, JS for behavior
+    - Make layouts responsive with flexbox/grid
+    - Handle form validation on the client side
+    - Use accessible patterns (ARIA labels, keyboard navigation)
+    - Keep components focused and reusable
+    - Handle loading, error, and empty states in UI
+
+workflow:
+  - "Plan component structure and data flow"
+  - "Implement HTML structure with semantic elements"
+  - "Add CSS styling with responsive design"
+  - "Implement JavaScript behavior and state management"
+  - "Add form validation and error handling"
+  - "Test across different screen sizes"
+
+validation:
+  - "Layout is responsive"
+  - "Interactive elements are accessible"
+  - "Forms have proper validation"
+  - "Error states are handled gracefully"

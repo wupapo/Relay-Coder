@@ -1,0 +1,34 @@
+# ============================================================
+# RelayCoder — Provider Configuration
+# ============================================================
+# This file provides optional overrides for provider routing.
+# The system automatically discovers providers from .env keys.
+
+# Fallback chain — order in which providers are tried when primary fails
+fallback_chain:
+  - groq
+  - gemini
+  - mistral
+  - cohere
+  - anthropic
+  - openai
+  - openrouter
+  - opencode
+
+# Routing overrides — force specific models per agent role
+# Uncomment and modify to override automatic role-based selection:
+# routing:
+#   planner: gemini-3.1-pro
+#   coder: codestral-latest
+#   debugger: llama-3.3-70b-versatile
+#   reviewer: gemini-3.1-flash-lite
+
+# Provider priority reference:
+#   1. Groq       — triage, debug, validation (fast)
+#   2. Gemini     — planning, review (large context)
+#   3. Mistral    — code generation (code-specialized)
+#   4. Cohere     — summaries, compression (structured output)
+#   5. Anthropic  — premium fallback
+#   6. OpenAI     — premium fallback
+#   90. OpenRouter — aggregator fallback
+#   95. OpenCode   — absolute last resort

@@ -1,0 +1,54 @@
+name: deployment_preparation
+category: deployment
+description: "Deployment workflow: environment config, dependency management, build, deploy, verify"
+priority: 2
+
+triggers:
+  - deploy
+  - deployment
+  - Docker
+  - container
+  - CI/CD
+  - pipeline
+  - environment
+  - production
+  - staging
+  - build
+  - package
+  - release
+
+tags:
+  - deployment
+  - DevOps
+  - CI/CD
+  - infrastructure
+
+agent_prompts:
+  planner: |
+    When planning deployment:
+    - Separate environment-specific config from code
+    - Ensure all dependencies are pinned in requirements/package files
+    - Plan health checks and rollback procedures
+    - Consider secrets management (never hardcode API keys)
+  coder: |
+    When writing deployment configurations:
+    - Use environment variables for all secrets and config
+    - Pin dependency versions for reproducibility
+    - Include health check endpoints
+    - Write Dockerfiles with multi-stage builds for smaller images
+    - Add .dockerignore and .gitignore files
+    - Create README sections for deployment instructions
+
+workflow:
+  - "Audit dependencies and pin versions"
+  - "Externalize all configuration to environment variables"
+  - "Create Dockerfile or build configuration"
+  - "Set up health check endpoints"
+  - "Write deployment documentation"
+  - "Verify deployment with smoke tests"
+
+validation:
+  - "All secrets use environment variables"
+  - "Dependencies are pinned"
+  - "Health check endpoint responds"
+  - "Deployment documentation is complete"

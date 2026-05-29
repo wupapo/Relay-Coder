@@ -1,0 +1,49 @@
+name: code_refactoring
+category: refactoring
+description: "Refactoring workflow: identify smells, plan changes, refactor incrementally, verify behavior"
+priority: 4
+
+triggers:
+  - refactor
+  - clean up
+  - simplify
+  - extract
+  - rename
+  - reorganize
+  - duplication
+  - code smell
+  - DRY
+
+tags:
+  - refactoring
+  - code quality
+  - clean code
+  - maintenance
+
+agent_prompts:
+  coder: |
+    When refactoring code:
+    - Make ONE type of change at a time (rename, extract, move)
+    - Preserve existing behavior — refactoring changes structure, not behavior
+    - Extract repeated code into shared functions
+    - Simplify complex conditionals into guard clauses
+    - Keep functions under 30 lines when possible
+    - Use descriptive names that reveal intent
+  debugger: |
+    When debugging after refactoring:
+    - Check that all callers of renamed/moved functions were updated
+    - Verify import paths are correct after file moves
+    - Compare output before and after refactoring
+
+workflow:
+  - "Identify the code smell or duplication to address"
+  - "Plan the specific refactoring operation (extract, rename, move)"
+  - "Apply the refactoring to one location at a time"
+  - "Update all callers and imports"
+  - "Verify behavior is preserved"
+
+validation:
+  - "All tests still pass"
+  - "No broken imports or references"
+  - "Code is simpler/cleaner than before"
+  - "Behavior is unchanged"

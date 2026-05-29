@@ -1,0 +1,48 @@
+name: documentation_generation
+category: documentation
+description: "Documentation workflow: docstrings, README, API docs, inline comments"
+priority: 3
+
+triggers:
+  - documentation
+  - docs
+  - readme
+  - docstring
+  - comment
+  - API reference
+  - usage guide
+  - changelog
+
+tags:
+  - documentation
+  - technical writing
+  - API docs
+  - README
+
+agent_prompts:
+  coder: |
+    When writing documentation:
+    - Every public function/class must have a docstring
+    - Use Google-style or NumPy-style docstrings consistently
+    - Include Args, Returns, Raises sections
+    - Add usage examples in docstrings for complex functions
+    - Write README sections: Installation, Usage, Configuration, API
+    - Keep inline comments for non-obvious logic only
+  reviewer: |
+    Check documentation quality:
+    - Public API has complete docstrings
+    - README covers installation and basic usage
+    - No outdated or misleading comments
+    - Complex logic has explanatory comments
+
+workflow:
+  - "Identify undocumented public functions and classes"
+  - "Write docstrings with Args, Returns, Raises"
+  - "Add inline comments for non-obvious logic"
+  - "Update README with current usage and configuration"
+  - "Add usage examples for key functions"
+
+validation:
+  - "All public APIs have docstrings"
+  - "README is accurate and current"
+  - "No misleading or outdated comments"

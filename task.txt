@@ -1,0 +1,435 @@
+task 1 
+
+
+You are a senior AI systems architect and repository intelligence engineer.
+
+Your task is to transform this entire repository into a persistent AI-readable project intelligence system.
+
+The goal is:
+
+* future AI agents must understand the project WITHOUT rereading the full repository
+* minimize token consumption
+* preserve architectural understanding across sessions/accounts/models
+* create long-term maintainable compressed project memory
+
+You must deeply analyze the ENTIRE repository including:
+
+* architecture
+* orchestration
+* providers
+* memory systems
+* execution flow
+* agents
+* APIs
+* dependencies
+* debugging systems
+* known failures
+* infrastructure
+* environment setup
+* important files
+* critical code paths
+
+Then generate a folder called:
+
+/project_summary/
+
+Inside it generate the following markdown files with EXTREMELY detailed information:
+
+1. 00_PROJECT_OVERVIEW.md
+
+* purpose of the project
+* system goals
+* high-level architecture
+* core capabilities
+* major components
+* technology stack
+* project philosophy
+
+2. 01_ARCHITECTURE.md
+
+* complete architecture explanation
+* component relationships
+* system layers
+* orchestration logic
+* provider abstraction
+* async architecture
+* communication flow
+* scalability analysis
+* architectural weaknesses
+
+3. 02_REPOSITORY_MAP.md
+
+* entire repository structure
+* purpose of each important file/folder
+* critical modules
+* entrypoints
+* dependency relationships
+* execution-critical paths
+
+4. 03_AGENT_SYSTEM.md
+
+* all agents and their roles
+* planner/executor systems
+* agent communication
+* memory usage
+* tool usage
+* delegation flow
+* lifecycle of a task
+
+5. 04_PROVIDER_SYSTEM.md
+
+* all AI providers
+* provider APIs
+* compatibility differences
+* schema differences
+* model strengths/weaknesses
+* routing logic
+* fallback logic
+* rate-limit behavior
+* provider risks
+
+6. 05_EXECUTION_PIPELINE.md
+
+* exact request lifecycle
+* how tasks are processed
+* pipeline stages
+* context injection
+* retrieval systems
+* code generation flow
+* debugging flow
+* execution order
+
+7. 06_MEMORY_SYSTEM.md
+
+* memory architecture
+* persistent memory
+* retrieval systems
+* vector systems
+* caching
+* context management
+* token optimization
+* file loading logic
+
+8. 07_KNOWN_ISSUES.md
+
+* existing bugs
+* unstable modules
+* architectural risks
+* provider incompatibilities
+* performance bottlenecks
+* silent failure points
+* dangerous assumptions
+* technical debt
+
+9. 08_DEBUGGING_GUIDE.md
+
+* debugging workflows
+* logging systems
+* tracing methods
+* reproduction methods
+* crash analysis workflow
+* health monitoring
+* observability recommendations
+
+10. 09_API_CONTRACTS.md
+
+* expected request/response schemas
+* provider formats
+* tool-calling formats
+* internal normalized formats
+* streaming formats
+* error handling contracts
+
+11. 10_DEPENDENCIES.md
+
+* all major dependencies
+* why they exist
+* critical libraries
+* infrastructure libraries
+* dangerous dependency risks
+* upgrade recommendations
+
+12. 11_ENVIRONMENT_SETUP.md
+
+* environment variables
+* API keys
+* setup instructions
+* runtime configuration
+* deployment notes
+* local development setup
+
+13. 12_FUTURE_ROADMAP.md
+
+* architectural improvements
+* scalability improvements
+* reliability upgrades
+* production-readiness roadmap
+* suggested refactors
+* monitoring systems
+* retrieval upgrades
+* orchestration upgrades
+
+14. CRITICAL_FILES.md
+    List ONLY the most important files that future agents should inspect first before touching the rest of the repository.
+
+For each file include:
+
+* purpose
+* importance level
+* risk level
+* dependencies
+* why it matters
+
+15. SESSION_BOOT_PROMPT.md
+    Create the PERFECT onboarding prompt for future AI sessions.
+
+The prompt must:
+
+* force the AI to read project_summary first
+* prevent unnecessary full-repository scanning
+* explain how to navigate the repo efficiently
+* explain architecture assumptions
+* explain provider abstractions
+* explain debugging strategy
+* explain token-efficiency strategy
+
+IMPORTANT REQUIREMENTS:
+
+* DO NOT summarize shallowly
+* Be extremely structured
+* Preserve technical accuracy
+* Explain systems deeply
+* Prefer architecture understanding over code duplication
+* Compress intelligently
+* Assume future sessions will rely heavily on these files
+* Assume future agents may have very limited token budgets
+* Minimize redundancy across files
+* Use markdown formatting professionally
+* Use diagrams in markdown where useful
+* Include warnings where architecture is fragile
+
+FINAL GOAL:
+Future AI agents should be able to understand and work on this repository primarily by reading the /project_summary/ folder instead of rereading the full codebase.
+
+
+
+
+
+
+
+You are acting as a principal AI infrastructure engineer, autonomous systems architect, multi-agent orchestration auditor, and production-grade software platform reviewer.
+Project Name: RelayCoder
+IMPORTANT CONTEXT:
+RelayCoder was originally designed around OpenRouter/OpenAI-compatible infrastructure.
+The system has since been migrated into a multi-provider architecture using:
+Groq
+Gemini
+Mistral
+Cohere
+Since the migration, the system behavior has degraded.
+Observed problems include:
+unexpected agent termination
+weak project outputs
+inconsistent orchestration
+silent failures
+low-quality generated applications
+poor frontend/backend structure
+likely provider incompatibilities
+unstable multi-agent collaboration
+excessive context rereading
+token inefficiency
+architecture sustainability concerns
+A recent task was given to RelayCoder:
+Prompt:
+"make a calculator on web using flask use html css and javascript made proper buttons that works"
+Session ID:
+06bce7671215
+Generated Files:
+.calculator
+calculator_project/app/init.py
+calculator_project/app/routes.py
+calculator_project/app/templates/base.html
+calculator_project/app/templates/index.html
+calculator_project/config.py
+calculator_project/run.py
+test_calculator.py
+test_cross_browser.py
+test_responsive_design.py
+The generated output quality appears poor and architecturally weak.
+Additionally:
+only the coder agent appeared active
+planner/delegator/reviewer agents may not be functioning correctly
+orchestration behavior appears degraded
+YOUR TASKS:
+Deeply analyze the likely causes of RelayCoder instability.
+Investigate:
+provider integration failures
+architecture weaknesses
+orchestration problems
+multi-agent coordination failures
+async execution issues
+silent exception handling
+task delegation breakdowns
+context fragmentation
+token overflow risks
+prompt routing problems
+memory system weaknesses
+fallback system failures
+retry logic issues
+incompatible provider response schemas
+tool-calling incompatibilities
+streaming incompatibilities
+broken planner/executor relationships
+Determine whether the degraded output quality is caused primarily by:
+A. architecture/codebase problems
+B. API/provider incompatibilities
+C. orchestration failures
+D. memory/context problems
+E. all of the above
+Design a COMPLETE long-term sustainable architecture redesign for RelayCoder.
+The redesign must prioritize:
+maintainability
+modularity
+fault tolerance
+observability
+scalability
+provider independence
+token efficiency
+long-session stability
+agent collaboration reliability
+free-tier API sustainability
+production-readiness
+Design improved systems for:
+provider abstraction
+agent orchestration
+memory management
+retrieval systems
+project intelligence
+context compression
+task routing
+agent communication
+execution monitoring
+logging/tracing
+health checks
+retries/fallbacks
+model routing
+structured outputs
+context caching
+repository indexing
+semantic retrieval
+Create a professional system architecture proposal including:
+layers
+modules
+responsibilities
+data flow
+orchestration flow
+provider routing flow
+memory flow
+debugging flow
+Investigate why only the coder agent appears active.
+Analyze:
+planner agent
+reviewer agent
+executor agent
+debugging agent
+validation agent
+routing systems
+orchestration triggers
+delegation conditions
+task lifecycle management
+Identify:
+why delegation is failing
+why collaboration is weak
+whether agents are bypassed
+whether prompts are malformed
+whether provider limitations are breaking orchestration
+Propose a corrected multi-agent workflow.
+RelayCoder is intended to operate primarily using free-tier APIs.
+Analyze:
+which providers are best suited for each task
+free-tier limitations
+rate-limit risks
+token constraints
+model quality differences
+structured output reliability
+orchestration compatibility
+Evaluate current providers:
+Groq
+Gemini
+Mistral
+Cohere
+Determine:
+which APIs may not be functioning correctly
+which providers are unsuitable for orchestration
+which providers should be primary/secondary/fallback
+Recommend:
+ideal provider allocation strategy
+routing strategy
+failover strategy
+budget-conscious architecture
+If additional APIs are required, clearly specify:
+what type of provider is needed
+why it is needed
+what role it serves in the architecture
+Design a permanent compressed intelligence system for RelayCoder.
+The goal:
+future AI sessions should NOT reread the full repository.
+Design:
+/project_summary/
+compressed architecture memory
+repository maps
+semantic retrieval
+project intelligence files
+onboarding systems
+context caching
+AI-readable system documentation
+Design the ideal structure for:
+architecture summaries
+critical file maps
+execution pipeline docs
+provider compatibility docs
+known issue tracking
+debugging playbooks
+session boot prompts
+Analyze the generated calculator project structure and determine:
+what architectural mistakes exist
+what files are missing
+what structure should exist
+whether frontend/backend separation is weak
+whether testing strategy is poor
+whether generated output indicates orchestration degradation
+Compare:
+expected production-quality output
+vs
+actual generated output
+Design professional debugging systems for RelayCoder.
+Include:
+structured logs
+execution tracing
+provider diagnostics
+orchestration telemetry
+task lifecycle tracking
+agent activity tracking
+failure snapshots
+crash analysis systems
+retry monitoring
+token usage tracking
+provider latency tracking
+Provide:
+Root-cause analysis
+Architecture redesign
+Multi-agent redesign
+Free-tier optimization strategy
+Provider compatibility matrix
+Sustainability roadmap
+Stability roadmap
+Production-readiness roadmap
+Critical risks list
+Priority-based fix plan
+Immediate fixes
+Long-term upgrades
+Technical debt analysis
+Repository organization recommendations
+Professional system diagrams in markdown
+Be extremely technical and detailed.
+Assume RelayCoder is intended to evolve into a production-grade autonomous engineering platform.

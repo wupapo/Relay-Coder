@@ -1,0 +1,80 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "relaycoder": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "RelayCoder",
+      "options": {
+        "baseURL": "http://127.0.0.1:8000/v1",
+        "apiKey": "relaycoder-local-no-key-needed"
+      },
+      "models": {
+        "llama-3.1-8b-instant":           { "name": "Groq Llama 3.1 8B (fast)" },
+        "llama-3.3-70b-versatile":         { "name": "Groq Llama 3.3 70B" },
+
+        "gemini-2.5-pro":                  { "name": "Gemini 2.5 Pro (1M context)" },
+        "gemini-2.5-flash-lite":           { "name": "Gemini 2.5 Flash-Lite (cheap)" },
+        "gemini-2.5-flash":                { "name": "Gemini 2.5 Flash" },
+
+        "gpt-oss-120b":                    { "name": "Cerebras / SambaNova gpt-oss-120b" },
+        "zai-glm-4.7":                     { "name": "Cerebras GLM-4.7" },
+
+        "DeepSeek-V3.2":                   { "name": "SambaNova DeepSeek-V3.2 (coder)" },
+        "DeepSeek-V3.1":                   { "name": "SambaNova DeepSeek-V3.1" },
+        "Meta-Llama-3.3-70B-Instruct":     { "name": "SambaNova Llama 3.3 70B" },
+        "Llama-4-Maverick-17B-128E-Instruct": { "name": "SambaNova Llama-4 Maverick" },
+        "MiniMax-M2.7":                    { "name": "SambaNova MiniMax M2.7" },
+
+        "gpt-4o":                          { "name": "GitHub Models GPT-4o (premium)" },
+        "gpt-4o-mini":                     { "name": "GitHub Models GPT-4o-mini" },
+        "Meta-Llama-3.1-405B-Instruct":    { "name": "GitHub Models Llama-3.1 405B" },
+
+        "command-r-08-2024":               { "name": "Cohere Command-R (reviewer)" }
+      }
+    }
+  },
+
+  "model": "relaycoder/Meta-Llama-3.3-70B-Instruct",
+  "small_model": "relaycoder/llama-3.1-8b-instant",
+
+  "agent": {
+    "build": {
+      "model": "relaycoder/Meta-Llama-3.3-70B-Instruct",
+      "tools": {
+        "write": true,
+        "edit": true,
+        "bash": true,
+        "read": true,
+        "grep": true,
+        "glob": true,
+        "list": true
+      }
+    },
+
+    "plan": {
+      "model": "relaycoder/gemini-2.5-pro",
+      "tools": {
+        "write": false,
+        "edit": false,
+        "bash": false,
+        "read": true,
+        "grep": true,
+        "glob": true,
+        "list": true
+      }
+    },
+
+    "review": {
+      "model": "relaycoder/command-r-08-2024",
+      "tools": {
+        "write": false,
+        "edit": false,
+        "bash": false,
+        "read": true,
+        "grep": true,
+        "glob": true,
+        "list": true
+      }
+    }
+  }
+}

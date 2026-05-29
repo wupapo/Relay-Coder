@@ -1,0 +1,52 @@
+name: test_driven_development
+category: testing
+description: "Testing workflow: write tests first, then implement, then verify coverage"
+priority: 4
+
+triggers:
+  - test
+  - testing
+  - unittest
+  - pytest
+  - coverage
+  - assertion
+  - mock
+  - fixture
+  - TDD
+
+tags:
+  - testing
+  - quality assurance
+  - verification
+  - test coverage
+
+agent_prompts:
+  coder: |
+    Follow test-driven development practices:
+    - Write test files alongside implementation files (test_*.py)
+    - Test both happy path and edge cases
+    - Use descriptive test names that explain what's being tested
+    - Mock external dependencies (API calls, file system, database)
+    - Assert specific values, not just truthiness
+    - Each test should test one thing
+  reviewer: |
+    When reviewing code, check for:
+    - Presence of test files for new functionality
+    - Test coverage of critical paths
+    - Proper use of assertions (not just print statements)
+    - Edge case coverage
+    - Absence of test interdependencies
+
+workflow:
+  - "Identify the functions/classes that need testing"
+  - "Write test cases covering normal input, edge cases, and error conditions"
+  - "Run tests to confirm they fail before implementation"
+  - "Implement the code to make tests pass"
+  - "Verify all tests pass"
+  - "Check for missing edge cases"
+
+validation:
+  - "All tests pass"
+  - "Critical paths have test coverage"
+  - "Edge cases are tested"
+  - "No flaky or timing-dependent tests"

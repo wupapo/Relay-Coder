@@ -1,0 +1,53 @@
+name: architecture_design
+category: architecture
+description: "Architecture design workflow: analyze requirements, design structure, define interfaces, plan implementation"
+priority: 5
+
+triggers:
+  - architecture
+  - design
+  - structure
+  - modular
+  - refactor
+  - reorganize
+  - patterns
+  - separation of concerns
+  - dependency
+  - interface
+
+tags:
+  - architecture
+  - design patterns
+  - system design
+  - modularity
+
+agent_prompts:
+  planner: |
+    When planning architecture changes:
+    - Start with dependency analysis: what depends on what
+    - Design interfaces before implementations
+    - Follow SOLID principles, especially single responsibility
+    - Minimize coupling between modules
+    - Plan for backward compatibility
+    - Consider the execution order of changes (dependencies first)
+  coder: |
+    When implementing architectural changes:
+    - Create abstract interfaces/protocols first
+    - Implement concrete classes that follow the interface
+    - Use dependency injection rather than hard-coded imports
+    - Keep modules focused: one concern per module
+    - Preserve existing public APIs unless explicitly changing them
+
+workflow:
+  - "Analyze current project structure and dependencies"
+  - "Identify components that need to change"
+  - "Design new interfaces and module boundaries"
+  - "Plan migration path from current to new architecture"
+  - "Implement changes in dependency order (leaf modules first)"
+  - "Verify existing tests still pass after changes"
+
+validation:
+  - "All interfaces are properly defined"
+  - "No circular dependencies introduced"
+  - "Existing functionality preserved"
+  - "Modules are properly separated"
