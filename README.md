@@ -187,7 +187,7 @@ flowchart LR
 
 ### 1. Clone & install
 ```bash
-git clone <your-repo-url>.git
+https://github.com/wupapo/Relay-Coder.git
 cd agentic_system
 source 
 pip install fastapi uvicorn   # for hybrid mode
@@ -646,27 +646,7 @@ The hybrid-mode "sidestep" for KI-001 through KI-004 means: opencode.ai's agent 
 
 ---
 
-## 🗺️ Roadmap
 
-Full P0→P3 plan with effort estimates in [`project_summary/12_FUTURE_ROADMAP.md`](project_summary/12_FUTURE_ROADMAP.md). Highlights:
-
-**Near-term (P0, ~6 days):**
-- [ ] Tool-calling enforcement at the provider layer (eliminates parsing bugs at the source)
-- [ ] `relaycoder doctor` subcommand — automated key validation cron
-- [ ] AST-validate patches before write
-
-**Mid-term (P1, ~2 weeks):**
-- [ ] Health-aware ModelRouter (don't propose models nobody can serve)
-- [ ] Diff-based reviews in standalone mode
-- [ ] `--budget-tokens` + `--max-runtime` task caps
-
-**Long-term (P2/P3):**
-- [ ] Docker-sandboxed code execution
-- [ ] Semantic retrieval (sqlite-vec) replacing keyword file selection
-- [ ] Multi-session multiplexing
-- [ ] DAG-aware planner enabling parallel agent execution
-
----
 
 ## 🧪 Tests
 
@@ -694,13 +674,7 @@ For new providers:
 
 ---
 
-## ⚠️ Security Notes
 
-- **`.env` is in `.gitignore`** — never commit it. Real API keys are in there.
-- **Code execution is enabled by default** (`ALLOW_CODE_EXECUTION=true`). Generated Python runs on your host with no sandbox. See `KI-019` for the documented risk and roadmap item P2.1 for Docker isolation.
-- **The proxy binds to `127.0.0.1` by default** — only accessible from your local machine. Don't expose it without adding auth.
-
----
 
 ## 📄 License
 
